@@ -1,4 +1,4 @@
-## Velkommen til projektgruppe (gruppe nr.'s) forside! 
+## Velkommen til projektgruppe 5's forside! 
 
 ### Generelt 
 Som besøgende vil man kunne tilgå en række oplysninger i relation til 3. semesterprojektet i uddannelsen som Diplomingeniør i Softwareteknologi:
