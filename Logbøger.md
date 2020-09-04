@@ -1,5 +1,8 @@
 Logbøger for opsummering af projektdagene skrives herunder - seneste logbog øverst. 
 -------------------------------------------------------------------
+**Logbog for d. 11/09-2020:**
+* N/A
+-------------------------------------------------------------------
 **Logbog for d. 03/09-2020:**
 * Vi fik udarbejdet samarbejdsaftale og vejlederaftale i fællesskab.
 * Der blev diskuteret diverse forventningsafstemninger og hvordan projektet skal forløbe.
