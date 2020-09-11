@@ -4,7 +4,7 @@ Logs of our project work is described below - last log inserted is always at the
 * N/A
 -------------------------------------------------------------------
 **Log for 03-09-2020:** 
-* We made our work agreements contract and supervisor contract together.
+* We made our Cooperation Agreement Contract and Supervisor Agreement Contract together.
 * There have been discussed expectations reconciliation and how the project should continue in the future.
 * Semester handbook and project case should be read before the meeting today, so the group had a overview of the expectations and requirements for the project.
 * There have been discussed how we could optimize our group work throughout the covid-19 situation, and secure that we all are taking safety precautions.
