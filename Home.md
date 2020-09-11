@@ -1,6 +1,6 @@
 ## Welcome to project group 5's page!
 
-### Generel 
+### General
 As a visitor you can access to a variety of information related to the 3 semester project in BEng in Software Technology:
 * The source code is located in the tab section **[[Code]](https://github.com/jokla17/3-semester-projekt)**
 * **[[Agendas]](https://github.com/jokla17/3-semester-projekt/wiki/Agendaer)** group- and supervisor meetings can be seen to the right on the panel **Pages** 
