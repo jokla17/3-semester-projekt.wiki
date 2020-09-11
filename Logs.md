@@ -1,7 +1,9 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 -------------------------------------------------------------------
 **Log for 11-09-2020**
-* N/A
+* We have changed the language of our Github pages to english from danish.
+* We have also changed the language of the group contract and the supervisor contract to english from danish.
+* The brewing simulation has been testet between the group members.
 -------------------------------------------------------------------
 **Log for 03-09-2020:** 
 * We made our Group Contract and Supervisor Contract together.
