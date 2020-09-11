@@ -1,6 +1,6 @@
-## Velkommen til projektgruppe 5's forside! 
+## Welcome to project group 5's page!
 
-### Generelt 
+### Generel 
 Som besøgende vil man kunne tilgå en række oplysninger i relation til 3. semesterprojektet i uddannelsen som Diplomingeniør i Softwareteknologi:
 * Kildekoden udviklet af projektgruppen ses under faneblandet **[[Code]](https://github.com/jokla17/3-semester-projekt)**
 * **[[Agendaer]](https://github.com/jokla17/3-semester-projekt/wiki/Agendaer)** for både gruppe- og vejledermøder, ses til højre under side panelet **Pages** 
