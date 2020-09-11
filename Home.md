@@ -1,11 +1,11 @@
 ## Welcome to project group 5's page!
 
 ### Generel 
-Som besøgende vil man kunne tilgå en række oplysninger i relation til 3. semesterprojektet i uddannelsen som Diplomingeniør i Softwareteknologi:
-* Kildekoden udviklet af projektgruppen ses under faneblandet **[[Code]](https://github.com/jokla17/3-semester-projekt)**
-* **[[Agendaer]](https://github.com/jokla17/3-semester-projekt/wiki/Agendaer)** for både gruppe- og vejledermøder, ses til højre under side panelet **Pages** 
-* **[[Logbøger]](https://github.com/jokla17/3-semester-projekt/wiki/Logb%C3%B8ger)** for opsummering af dagene med projektarbejde, ses til højre under side panelet **Pages**
-* **[[Referater]](https://github.com/jokla17/3-semester-projekt/wiki/Referater)** for opsummering af samtalerne mellem vejleder og gruppen, ses til højre under side panelet **Pages**
+As a visitor you can access to a variety of information related to the 3 semester project in BEng in Software Technology:
+* The source code is located in the tab section **[[Code]](https://github.com/jokla17/3-semester-projekt)**
+* **[[Agendaer]](https://github.com/jokla17/3-semester-projekt/wiki/Agendaer)** group- and supervisor meetings can be seen to the right on the panel **Pages** 
+* **[[Logbøger]](https://github.com/jokla17/3-semester-projekt/wiki/Logb%C3%B8ger)** summary of the work of the days can be seen to the right on the panel **Pages**
+* **[[Referater]](https://github.com/jokla17/3-semester-projekt/wiki/Referater)** summary of the meetings between the group and the supervisor can be seen to the right on the panel **Pages**
 
 ***
 
@@ -18,4 +18,4 @@ Som besøgende vil man kunne tilgå en række oplysninger i relation til 3. seme
 ***
 
 
-Udarbejdet af: _Jonas, Arem, Emma, Andreas, Karthikan, og Wahid_.
+Made by: _Jonas, Arem, Emma, Andreas, Karthikan, og Wahid_.
