@@ -4,7 +4,7 @@
 As a visitor you can access to a variety of information related to the 3 semester project in BEng in Software Technology:
 * The source code is located in the tab section **[[Code]](https://github.com/jokla17/3-semester-projekt)**
 * **[[Agendaer]](https://github.com/jokla17/3-semester-projekt/wiki/Agendaer)** group- and supervisor meetings can be seen to the right on the panel **Pages** 
-* **[[Logbøger]](https://github.com/jokla17/3-semester-projekt/wiki/Logb%C3%B8ger)** summary of the work of the days can be seen to the right on the panel **Pages**
+* **[[Logbøger]](https://github.com/jokla17/3-semester-projekt/wiki/Logb%C3%B8ger)** Written logs of the work of the days can be seen to the right on the panel **Pages**
 * **[[Referater]](https://github.com/jokla17/3-semester-projekt/wiki/Referater)** summary of the meetings between the group and the supervisor can be seen to the right on the panel **Pages**
 
 ***
