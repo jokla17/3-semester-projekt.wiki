@@ -18,4 +18,4 @@ As a visitor you can access to a variety of information related to the 3 semeste
 ***
 
 
-Made by: _Jonas, Arem, Emma, Andreas, Karthikan, og Wahid_.
+Made by: _Jonas, Arem, Emma, Andreas, Karthikan, and Wahid_.
