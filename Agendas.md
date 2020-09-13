@@ -1,7 +1,7 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 18-09-2020:**
-* We would like you to read and consider the groupcontract and the supervisorcontract
+* We would like you to read and consider the group contract and the supervisor contract
 * We would like to discuss your expectation to us and our expectation to you
 
 **Agenda for the group meeting d. 18-09-2020:**
@@ -10,6 +10,6 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Read the agreements for spelling errors
 * Project proposal
 * Run the beer simulation
-* Read requirements specification
+* Read the requirements specification
 * Read about inception phase
 * Guidelines for project work (From LB)
