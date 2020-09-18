@@ -7,7 +7,7 @@ Logs of our project work is described below - last log inserted is always at the
 * We started out with dividing us up in three groups each with two persons and choosing three sections each in the project proposal document and work on 
   them.
 * We nearly finished the project proposal but some section were left untouched due to disagreement and confusion on how to approach them. 
-* It was decided that some questions should be prepared for the supervisor on how we should approach the untouched sections.
+* It was decided that some questions should be prepared for the next supervisor meeting on how we should approach the untouched sections.
 -------------------------------------------------------------------
 **Log for 11-09-2020:**
 * We have changed the language of our Github pages to english from danish.
