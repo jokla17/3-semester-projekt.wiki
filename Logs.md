@@ -1,5 +1,14 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 -------------------------------------------------------------------
+**Log for 18-09-2020:**
+* We started the work of the day with a zoom meeting with our supervisor. We talked through our questions that we have prepared for the meeting.
+* After the meeting we went through the subjects that were discussed in the meeting and decided on how we would approach the project. We decided to do as 
+  we have done in the previous semester.
+* We started out with dividing us up in three groups each with two persons and choose three sections each in the project proposal document and work on 
+  them.
+* We nearly finished the project proposal but some section were left untouched due to disagreement and confusion on how to approach them. 
+* It was decided that some questions should be prepared for the supervisor on how we should approach the untouched sections.
+-------------------------------------------------------------------
 **Log for 11-09-2020:**
 * We have changed the language of our Github pages to english from danish.
 * We have also changed the language of the group contract and the supervisor contract to english from danish.
