@@ -9,7 +9,9 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * To the next meeting the group have to catch up with:
 * Read the project proposol for spelling errors
 * Any extra content to the sections should be written in ().
+* Add all requirements in product backlog (kaban board).
 * Add figure number ..
+
 
 
 **Agenda for the supervisor meeting d. 18-09-2020:**
