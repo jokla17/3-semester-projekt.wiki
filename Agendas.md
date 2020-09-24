@@ -10,6 +10,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Read the project proposol for spelling errors
 * Any extra content to the sections should be written in ().
 * Add all requirements in product backlog (kaban board).
+* Make a booking for the beer-machine.
 * Add figure number ..
 
 
