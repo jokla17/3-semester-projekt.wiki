@@ -1,7 +1,8 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 02/10-2020:**
-* 
+* We would like to discuss our solutions and related research sections 
+* If its possible to look through our final proposal document and get relevant input. 
 
 **Agenda for the group meeting d. 02/10-2020:**
 * Make a Gantt Diagram
