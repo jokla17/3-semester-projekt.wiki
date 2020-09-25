@@ -9,8 +9,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Everyone reads the final proposal and make comments if anything is wrong or wierd/hard to understand.
 * Everyone read the product backlog and add new ones, if needed.
 * On monday 28th the group has booked the beer machine room and can have a look at it.
-
-
+-------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 25-09-2020:**
 * We would like to know exactly what question 4,2 and 4,3 is about. (shorturl.at/wFV25)
 * We would also like you to read our projectproposal as it is so far, and comment on things that are good and bad.
@@ -22,13 +21,10 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Add all requirements in product backlog (kaban board).
 * Make a booking for the beer-machine.
 * Add figure number ..
-
-
-
+-------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 18-09-2020:**
 * We would like you to read and consider the group contract and the supervisor contract
 * We would like to discuss your expectation to us and our expectation to you
-
 
 **Agenda for the group meeting d. 18-09-2020:**
 * To the next meeting the group have to catch up with:
