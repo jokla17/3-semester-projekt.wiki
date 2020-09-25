@@ -1,5 +1,20 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 25-09-2020**
+* For our questions about section 4.2 and 4.3 it was concluded that all that we are going to use to custormize our software are enough for the two 
+  sections.
+* Parissa said expectations don't need to be written in the related research section. She told the group that research about automation could be written 
+  instead in the section, research about the beer machines functionality is an example on what should be written in that section. It does not have to be 
+  detailed but enough so that it is understandable.
+* She also said that the main problem in our project is to make a connection between a human user and the beer machine. Reverse engineering is going to 
+  be used on this.
+* For the section 8.2, there needs to deliver a user interface, a complete report with new improvements.
+* Only the online exam together with the final report will be graded, all other assignments and documents handed in will not be graded.
+* 10 pages in the proposal document is maximum, some of the written text in the proposal document can be used in the final report.
+* Parissa wants a link to our proposal document before we hand it in.
+* Parissa wants all links related to the project directly from Wahid Tobias.
+* The group have given permission by Parissa to send her a mail project related in the weekdays.
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 18-09-2020**
 * Parissa will look through our supervisor and group contracts during this week and send us the accept some time next week and any relevant input if necessary. Her exceptations are generally not that high but she wants us to make a time table so we will know what and when different milestones should be conducted and she expects us to stick to that time tables and the agreements, and that we will be on time for all our meetings. 
 * We will select a contact person which will be Wahid, that she will send the invitations, reminders and questions for. 
