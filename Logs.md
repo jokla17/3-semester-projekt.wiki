@@ -1,5 +1,9 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 -------------------------------------------------------------------
+**Log for 25-09-2020:**
+* Project proposal document finalized, with spelling- and grammar check plus missing sections
+* Beer machine room booked for monday 28/09-2020 at 10:30, every member is so far expected to be present
+-------------------------------------------------------------------
 **Log for 18-09-2020:**
 * We started the work of the day with a zoom meeting with our supervisor. We talked through our questions that we have prepared for the meeting.
 * After the meeting we went through the subjects that were discussed in the meeting and decided on how we would approach the project. We decided to do as 
