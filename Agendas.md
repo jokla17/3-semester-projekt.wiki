@@ -5,7 +5,11 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * If its possible to look through our final proposal document and get relevant input. 
 
 **Agenda for the group meeting d. 02/10-2020:**
-* Make a Gantt Diagram
+* Make a Gantt Diagram.
+* Everyone reads the final proposal and make comments if anything is wrong or wierd/hard to understand.
+* Everyone read the product backlog and add new ones, if needed.
+* On monday 28th the group has booked the beer machine room and can have a look at it.
+
 
 **Agenda for the supervisor meeting d. 25-09-2020:**
 * We would like to know exactly what question 4,2 and 4,3 is about. (shorturl.at/wFV25)
