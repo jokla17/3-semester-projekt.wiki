@@ -3,7 +3,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 **Agenda for the supervisor meeting d. 02/10-2020:**
 * We would like to discuss our solutions and related research sections 
 * If its possible to look through our final proposal document and get relevant input. 
-* Since we know how to manage the beer-machine physically, and how to have it interconnected to our software would be optimal to begin the implementation activity now?
+* Since we know how to manage the beer-machine physically, and we have it interconnected to our software would be optimal to begin the implementation activity now?
 
 
 **Agenda for the group meeting d. 02/10-2020:**
