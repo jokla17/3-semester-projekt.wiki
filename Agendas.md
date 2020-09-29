@@ -8,13 +8,13 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 **Agenda for the group meeting d. 02/10-2020:**
 * Submit the proposal draft on blackboard.
+* Invite the other groups (04 and 06) on zoom for review and find a date before the 9th of october (Formal invite on mail)
 * Make a Gantt Diagram.
 * Everyone reads the final proposal and make comments if anything is wrong or wierd/hard to understand.
 * On monday 28th the group has booked the beer machine room and can have a look at it.
 * Take a look at the product backlog
 * Start on writing the rapport.
 * Book the beer-simulator room, and how many times a week.
-* Invite the ohter groups on zoom for review and find a date before the 9th of october.
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 25-09-2020:**
 * We would like to know exactly what question 4,2 and 4,3 is about. (shorturl.at/wFV25)
