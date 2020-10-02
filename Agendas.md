@@ -1,7 +1,7 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 09/10-2020:**
-
+* Discuss the reviews of the proposal document.
 
 **Agenda for the group meeting d. 09/10-2020:**
 * Invite the groups and Parisa for the peer-2-peer review 09/10, group 4 is invited from 8.00-8.30 and group 6 is invited from 8.30-9.00
