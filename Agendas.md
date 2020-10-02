@@ -9,8 +9,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Finishing the inception phase and start on the elaboration phase. 
 * Get started on the project report, like the requirements, analysis and the architecture. 
 * A scrum master have been selected and we will start using the scrum framework for the next meeting.
-
-
+-------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 02/10-2020:**
 * We would like to discuss our solutions and related research sections 
 * If its possible to look through our final proposal document and get relevant input. 
