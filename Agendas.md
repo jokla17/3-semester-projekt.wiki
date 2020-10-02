@@ -4,7 +4,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 
 **Agenda for the group meeting d. 09/10-2020:**
-* Invite the groups and parissa for the peer-2-peer review 09/10, group 4 is invited from 8.00-8.30 and group 6 is invited from 8.30-9.00
+* Invite the groups and Parisa for the peer-2-peer review 09/10, group 4 is invited from 8.00-8.30 and group 6 is invited from 8.30-9.00
 * Book the beer machine again during week 41
 * Write the reviews for group 4 and 6 on monday 05/10. 
 * Get started on the project report, like the requirements, analysis and the architecture. 
