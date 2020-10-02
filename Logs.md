@@ -1,5 +1,13 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 -------------------------------------------------------------------
+**Log for 02-10-2020:**
+* The project proposal (draft assignment) was submitted on Blackboard.
+* The project proposal was sent to both group 04 and group 06 respectively,
+and the review meeting are on friday 02-10-2020. - Group 4: 08:00 to 09:00 and Group 6: 08:30 to 09:00.
+* Monday 05-10-2020 is the day, where we review group 04 and 06's proposals together, 11'o clock in the morning.
+* Project report sections has been shared throughout the group members, so the group has something to work with to next friday.
+* The group might book the beer machine monday 05-10-2020.
+-------------------------------------------------------------------
 **Log for 25-09-2020:**
 * Project proposal document finalized, with spelling- and grammar check plus missing sections
 * Beer machine room booked for monday 28/09-2020 at 10:30, every member is so far expected to be present
