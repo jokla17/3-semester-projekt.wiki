@@ -5,7 +5,8 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 **Agenda for the group meeting d. 09/10-2020:**
 * Invite the groups and Parisa for the peer-2-peer review 09/10, group 4 is invited from 8.00-8.30 and group 6 is invited from 8.30-9.00
-* Write the reviews for group 4 and 6 on monday 05/10. 
+* The reviews for group 4 and 6 will be written on monday 05/10. 
+* Finishing the inception phase and start on the elaboration phase. 
 * Get started on the project report, like the requirements, analysis and the architecture. 
 * A scrum master have been selected and we will start using the scrum framework for the next meeting.
 
