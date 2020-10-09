@@ -1,0 +1,48 @@
+**Scrum Meeting**
+1. Hvad har jeg lavet siden sidst? / Hvad have I done since the last meeting?
+2. Hvad vil jeg lave til næste gang? / What will I make till the meeting?
+3. Er der noget der forhindrer mig at nå dette? / Is there something that will stop me from doing that?
+
+**Scrum Retrospective**
+1. Start doing
+2. Stop doing
+3. Continue doing
+
+***
+
+**Scrum meeting 09-10-2020**
+
+Andreas
+
+1. Wrote about the main problem and sub questions, while also answering both in the project report.
+He also used the 'updated' version of the problem analysis from the report instead of the proposal.
+2. Will finish answering the main problem and sub questions.
+3. If we are not finished deciding the sub questions.
+
+Jonas
+1. Had the responsibility to write the introduction section in the report (draft version), and the sub
+sections associated with the introduction.
+2. Will continue on the introduction, based on the feedback given 09-10-2020.
+3. Before doing the 2. point, a discussion is needed. 
+
+Karthi
+1. Planning and organisation in the project report.
+2. Look at the planning and organisation based on feedback.
+3. N/A
+
+Arem
+1. Statistical and dynamical models of analyzation, could not be completed, due to us not having decided
+if we wanted code OOP or not - however, he created detailed requirements out of the outline.
+2. Continue on creating either statistical or dynamical model - if possible.
+3 If the group does not decide what programming paradigm ot use.
+
+Emma
+1. Same reason as Arem, statistical and dynamical models of analyzation, could not be completed, due to us not having decided if we wanted code OOP or not. However, she will start creating those by monday 12-10-2020.
+2. Begin with design and implementation if possible.
+3. N/A
+
+**Scrum retrospective 09-10-2020**
+* Start with the implementation activity week 43.
+* N/A
+* Continue our project report development.
+
