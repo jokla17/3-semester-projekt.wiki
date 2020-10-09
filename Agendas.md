@@ -5,6 +5,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Complete the tasks in the task manager that each individual group members have been assigned to.
 * Schedule one or more days with the beer machine.  
 * If possible, people can research about the implementation or create extra documentation (but a requirement is discuss it with the group at some point)
+* Each day in the project week is used for the project.
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 09/10-2020:**
 * Discuss the reviews of the proposal document.
