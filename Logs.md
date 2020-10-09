@@ -1,5 +1,17 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 -------------------------------------------------------------------
+**Log for 09-10-2020:**
+* A Scrum-meeting was done in the start of the meeting.
+* The peer-2-peer review was done with the two groups.
+* The reviews was discussed and corrected in the proposal.
+* Meeting with Parisa 21-10-2020 at 11pm was planned.
+* The project proposal was corrected and ready for submisson.
+
+
+
+
+
+
 **Log for 02-10-2020:**
 * The project proposal (draft assignment) was submitted on Blackboard.
 * The project proposal was sent to both group 04 and group 06 respectively,
