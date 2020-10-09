@@ -1,5 +1,18 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 09-10-2020**
+* Parisa agreed with most of the points in the reviews sent to us from group 04 and group 06.
+* Section 3.2 'Requirements with MoSCoW' should be with a capital S.
+* No table of contents - however, it was fine since the max-limit of pages is 10.
+* Paria does not think, there is need for huge fundamental changes, it is all good. 
+* Some sections of the proposal should be revised.
+* Grammatical errors should be fixed.
+* We need to regard the project as something we have to do with good ideas, where the idea is
+to use the knowledge from previous semesters.
+* Submit final project foundation hand-in October 18, Sunday, 23:59 CET.
+* We have scheduled a meeting with Parisa October 21, Wedensday, 11 am CET. 
+
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 25-09-2020**
 * For our questions about section 4.2 and 4.3 it was concluded that all that we are going to use to custormize our software are enough for the two 
   sections.
