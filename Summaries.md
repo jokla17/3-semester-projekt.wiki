@@ -4,7 +4,7 @@ Summaries of the supervisor meetings are listed below - last summary is at the t
 * Parisa agreed with most of the points in the reviews sent to us from group 04 and group 06.
 * Section 3.2 'Requirements with MoSCoW' should be with a capital S.
 * No table of contents - however, it was fine since the max-limit of pages is 10.
-* Paria does not think, there is need for huge fundamental changes, it is all good. 
+* Parisa does not think, there is need for huge fundamental changes, it is all good. 
 * Some sections of the proposal should be revised.
 * Grammatical errors should be fixed.
 * We need to regard the project as something we have to do with good ideas, where the idea is
