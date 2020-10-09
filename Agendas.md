@@ -1,4 +1,8 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
+**Agenda for the group meeting d. 21/10-2020:**
+* Finish the proposal document and hand it in.
+* Complete the tasks in the task manager that each individual group members have been assigned to.
+* Schedule a time with the beer machine.  
 -------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 09/10-2020:**
 * Discuss the reviews of the proposal document.
