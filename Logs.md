@@ -1,4 +1,13 @@
 Logs of our project work is described below - last log inserted is always at the top. 
+
+**Log for 19-10-2020:**
+* A Scrum-meeting was done in the start of the meeting.
+* We have produced a deployment diagram, which is going to be filled with more information later.
+* We have had a lot of discussion about how the project is going to be and our expectation to the project as a whole.
+* We have spoken a lot and clarified most aspects of the project and the program that we will produce.
+* We have set ourselves a end goal for the week, which we aim to complete.
+* We are waiting on the new location for the BPM, so we can book it and have another look at it.
+
 -------------------------------------------------------------------
 **Log for 09-10-2020:**
 * A Scrum-meeting was done in the start of the meeting.
