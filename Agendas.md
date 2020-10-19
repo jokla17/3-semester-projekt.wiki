@@ -4,6 +4,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Read the documents written by Jonas and Wahid, and read various documentation from our courses. 
 * The concept of working with multiple programming languages (optional)
 * Try to work with UA expert (OPC client) to make productions with the beer machine (has to work on every pc) 
+* If people has time, try to make some ideas of how to make a web service on their own (theoretical with protocols, REST api)
 ------------------------------------------------------------------
 **Agenda for the group meeting d. 19/10-2020:**
 * Finish the proposal document and hand it in before 18-10-2020
