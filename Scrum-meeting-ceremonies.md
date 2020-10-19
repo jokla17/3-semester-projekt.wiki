@@ -8,9 +8,41 @@
 2. Stop doing
 3. Continue doing
 
-***
+**Scrum meeting 19-10-2020**
 
-**Scrum meeting 09-10-2020**
+Andreas
+1. Made quite a large amount of text for the dynamic analysis model in the project model.
+2. N/A
+3. N/A
+
+Jonas
+1. Made a document on Teams that specifies 'in-details' how and what the project is all about.
+2. N/A
+3. N/A
+
+ 
+Karthi
+1. Made detailed use-case descriptions in the project report with Karthi.
+2. N/A
+3. N/A
+
+
+Arem
+1. Made detailed use-case descriptions in the project report with Karthi. Found a link that that he shared with us, about the differences between OOP and functional programming. 
+2. N/A
+3. N/A
+
+Emma
+1. Made noun-verb analysis, class-candidate table, domain model and read Arem's link and Jonas' document.
+2. N/A
+3. N/A
+
+**Scrum retrospective 19-10-2020**
+* N/A
+* N/A
+* N/A
+
+**Scrum meeting 19-10-2020**
 
 Andreas
 
