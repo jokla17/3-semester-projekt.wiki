@@ -1,8 +1,11 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
-
-
 ------------------------------------------------------------------
-**Agenda for the group meeting d. 21/10-2020:**
+**Agenda for the group meeting d. 20/10-2020:**
+* Read the documents written by Jonas and Wahid, and read various documentation from our courses. 
+* The concept of working with multiple programming languages (optional)
+* Try to work with UA expert (OPC client) to make productions with the beer machine (has to work on every pc) 
+------------------------------------------------------------------
+**Agenda for the group meeting d. 19/10-2020:**
 * Finish the proposal document and hand it in before 18-10-2020
 * Complete the tasks in the task manager that each individual group members have been assigned to.
 * Schedule one or more days with the beer machine.  
