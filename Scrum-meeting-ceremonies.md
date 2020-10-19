@@ -28,7 +28,6 @@ Karthi
 2. N/A
 3. N/A
 
-
 Arem
 1. Made detailed use-case descriptions in the project report with Karthi. Found a link that that he shared with us, about the differences between OOP and functional programming. 
 2. N/A
@@ -36,6 +35,11 @@ Arem
 
 Emma
 1. Made noun-verb analysis, class-candidate table, domain model and read Arem's link and Jonas' document.
+2. N/A
+3. N/A
+
+Wahid
+1. RESTful guide on teams, Wrote alot of text with Andreas about the dynamic analysis model, updated out deployment diagram with a java/javascript communication setup. Overview of the project with Jonas' document.
 2. N/A
 3. N/A
 
