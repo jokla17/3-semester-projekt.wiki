@@ -3,6 +3,10 @@
 2. Hvad vil jeg lave til næste gang? / What will I make till the meeting?
 3. Er der noget der forhindrer mig at nå dette? / Is there something that will stop me from doing that?
 
+
+***
+
+
 **Scrum Retrospective**
 1. Start doing
 2. Stop doing
