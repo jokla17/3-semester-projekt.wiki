@@ -42,6 +42,8 @@ Emma
 * N/A
 * N/A
 
+***
+
 **Scrum meeting 19-10-2020**
 
 Andreas
