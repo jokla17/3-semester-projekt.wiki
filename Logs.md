@@ -1,5 +1,11 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+**Log for 20-10-2020:**
+* We made state-chart diagram, sequence diagram, domainmodel and acitivity diagram
+* We have connected all the group members to the github(maven) and found a way to program all together in real-time
+* We made the blueprint(shell) for the OPC-client
+
+------------------------------------------------------------------
 **Log for 19-10-2020:**
 * A Scrum-meeting was done in the start of the meeting.
 * We have produced a deployment diagram, which is going to be filled with more information later.
