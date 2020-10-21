@@ -1,5 +1,21 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 21-10-2020**
+* Feedback on the group' chosen route, when it comes to our development process.
+- Deployment diagram: does not have a connected database.
+- Domain model: -----
+* Parisa asking for a highlevel diagram, for a better understanding.
+- Wahid views the java/Javascript communication setup, and goes through the high-level diagram.
+* The way we implement is our way, and the group wont get any critic for the implementation as long it is a working program and we use the things that we have learnt.
+* This semesterproject is not limited.
+*Parisa only cares about the program works correctly, of the requirements that we were given.
+* It is a good thing if the interface, user-friendly and has a good structure.
+* When writing the report,  we should not go through too much code, but give small example´s of code, and explain what.
+* Process and the outcome is a important section in the report.
+* Maked the report fun to read.
+* Send tecnical questions to parisa by mail.
+
+
 **Summary of the supervisor meeting 09-10-2020**
 * Parisa agreed with most of the points in the reviews sent to us from group 04 and group 06.
 * Section 3.2 'Requirements with MoSCoW' should be with a capital S.
