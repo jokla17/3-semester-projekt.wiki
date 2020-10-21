@@ -3,6 +3,7 @@ Logs of our project work is described below - last log inserted is always at the
 **Log for 21-10-2020:**
 * We started out the day by programming together with live share, getting everyone connected and able to code live together
 * We have been making a program that can read and write from the BPM - we tested a lot of the system and made changes that was needed.
+* we have made basic methods for the OPC client
 
 -----------------------------------------------------------------
 **Log for 20-10-2020:**
