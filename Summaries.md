@@ -13,7 +13,7 @@ Summaries of the supervisor meetings are listed below - last summary is at the t
 * When writing the report,  we should not go through too much code, but give small example´s of code, and explain what.
 * Process and the outcome is a important section in the report.
 * Make the report fun to read.
-* Send tecnical questions to parisa by mail.
+* Send tecnical questions to Parisa by mail.
 
 
 **Summary of the supervisor meeting 09-10-2020**
