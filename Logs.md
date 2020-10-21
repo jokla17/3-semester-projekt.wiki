@@ -1,5 +1,10 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+**Log for 21-10-2020:**
+* We started out the day by programming together with live share, getting everyone connected and able to code live together
+* We have been making a program that can read and write from the BPM - we tested a lot of the system and made changes that was needed.
+
+-----------------------------------------------------------------
 **Log for 20-10-2020:**
 * We made state-chart diagram, sequence diagram, domainmodel and acitivity diagram
 * We have connected all the group members to the github(maven) and found a way to program all together in real-time
