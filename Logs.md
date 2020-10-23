@@ -1,5 +1,17 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+**Log for 23-10-2020:**
+* We made it possible to read and write to/from the website.
+* We made a few changes to the website, so we can start a production via the start button on the website.
+* We made new goals on the Kanban board.
+
+----------------------------------------------------------------
+**Log for 22-10-2020:**
+* We made a skelet for the website.
+* We connected the server and website so we can read from the website to the server.
+* We made the server execute jar-files.
+
+----------------------------------------------------------------
 **Log for 21-10-2020:**
 * We started out the day by programming together with live share, getting everyone connected and able to code live together
 * We have been making a program that can read and write from the BPM - we tested a lot of the system and made changes that was needed.
