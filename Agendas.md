@@ -1,4 +1,5 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
+
 **Agenda for the group meeting d. 30/10-2020:**
 * Split up into groups and continue development of essential functionality
 ------------------------------------------------------------------
