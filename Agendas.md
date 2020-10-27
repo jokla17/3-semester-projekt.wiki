@@ -1,10 +1,10 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 
-**Agenda for the group meeting d. 30/10-2020:**
-* Split up into groups and continue development of essential functionality
-------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 30/10-2020:**
 * Showcase what we have right now and show the working prototype. 
+
+**Agenda for the group meeting d. 30/10-2020:**
+* Split up into groups and continue development of essential functionality
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 22/10-2020:**
 * The team will research different Java packages that enable the OPCUA-client to send, receive and interpret HTTP requests
