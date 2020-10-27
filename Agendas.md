@@ -1,5 +1,5 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
-
+------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 30/10-2020:**
 * Showcase what we have right now and show the working prototype. 
 
