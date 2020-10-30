@@ -1,5 +1,14 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 30-10-2020**
+* We started the meeting with giving Parisa access to our github, which we made private.
+* After this we showed her the current program. 
+* She thinks is looks nice. 
+* She think the website Tobias made in his sparetime looks nice. 
+* We spoke back and forth about the beermachine location.
+
+
+
 **Summary of the supervisor meeting 21-10-2020**
 * Feedback on the group' chosen route, when it comes to our development process.
 - Deployment diagram: does not have a connected database.
