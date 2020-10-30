@@ -1,6 +1,6 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 **Log for 30-10-2020:**
-* We started on the website and set up all the functionality while maintaining it as user friendly.
+* We started on the website and set up all the different functionality while maintaining it as user friendly. 
 * We worked on the code in the client to optimize the subscription functionality and making it show all the different variables in an JSON format besides only prodProcessedCount.
 
 
