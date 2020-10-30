@@ -3,12 +3,14 @@ Agendas for the group- and supervisor meetings is described below - the last age
 **Agenda for the supervisor meeting d. 6/11-2020:**
 * Showcase the current website, have to be updated......
 
-
-
-
-
-
-
+**Agenda for the group meeting d. 6/11-2020:**
+* N/A
+------------------------------------------------------------------
+**Agenda for the group meeting d. 2/11-2020:**
+* Meeting 10 AM 02/11/2020 at the beer machine.
+* Stream the session on Discord for groups members not able to meet physically. 
+* 1 AM we are back home, and are meeting again on Discord in order to continue programming and talk about the report.
+------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 30/10-2020:**
 * Showcase what we have right now and show the working prototype. 
 
