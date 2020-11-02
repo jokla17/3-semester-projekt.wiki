@@ -1,10 +1,14 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 6/11-2020:**
-* Showcase the current website, have to be updated......
+* Showcase the current website and code.
+* If Thomas has not answered our email , remind Thomas to answer our email.
+* Feedback of our design.
+
 
 **Agenda for the group meeting d. 6/11-2020:**
-* N/A
+* Emma, Wahid and Karthikan have to write about the design section in the report.
+* Andreas, Jonas and Arem have to write about the implementation section in report. 
 ------------------------------------------------------------------
 **Agenda for the group meeting d. 2/11-2020:**
 * Meeting 10 AM 02/11/2020 at the beer machine.
