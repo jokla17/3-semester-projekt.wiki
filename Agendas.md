@@ -1,4 +1,11 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
+
+
+**Agenda for the supervisor meeting d. 13/11-2020:**
+* Showcase the current website (updates from last time)
+* 
+
+
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 6/11-2020:**
 * Showcase the current website and code.
