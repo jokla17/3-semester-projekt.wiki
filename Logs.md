@@ -1,5 +1,12 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+**Log for 06-11-2020:**
+* We have implemented a database using Mongodb.
+* We have added the rest of the HTML templates.
+* We have started signing the batch report template.
+* Fixed start, stop, clear, reset and abort buttons on the index.html file.
+* We have setup our mongodb database to work with the CRUD format.
+* We have made text formating of database inputs. 
 
 **Log for 30-10-2020:**
 * We continued working on the website and set up all the different functionality while maintaining it as user friendly. 
