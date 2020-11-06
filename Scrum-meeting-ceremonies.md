@@ -9,6 +9,37 @@
 3. Continue doing
 
 ***
+**Scrum meeting 06-11-2020**
+
+Andreas
+1. Sekvensdiagram - created in draw io with Svane, and a description of how the system works. 
+2. Write the report. 
+3. Nope.
+
+Jonas
+1. CRC cards for the OPC client, and some descriptions - a lot of them is the same. 
+2. Write something in the implementation section.
+3. Nope.
+ 
+Karthi
+1. Wrote report implementation for css section.
+2. Look more at the report. 
+3. Nope. 
+
+Arem
+1. UML class diagram about the OPCUA client and the relations to other classes (need to be edited)
+2. Add more descriptions, implementation section in report. 
+3. Nope. 
+
+Emma
+1. Wrote about the GUI, logo, and the palette in the report. 
+2. Report and programming.
+3. Nope. 
+
+Wahid
+1. HTML and some of the CSS section the report, and updating the front-end.    
+2. Everything.
+3. Nope.
 
 **Scrum meeting 19-10-2020**
 
