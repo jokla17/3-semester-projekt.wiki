@@ -1,5 +1,13 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 06-11-2020** 
+* We showed her our website:
+* She thought it looked good and had a few questions regarding the website functionality;
+* What is our inputs and outputs in the system? The input would be batch ID, product type, amount, machine speed and press start. The real time visualization is output in a sense of pressing start will display all the data in real time. We also explained her about the vibration and humidity variables which will be used for the batch report.
+* She asked about how we will define the acceptable products. We discussed how it would be the total amount produced minus the defective one and we don’t have anything to do with the definition of an defective product. Parisa then suggested that we could calculate it by plotting the errors against the machine speed to find the optimal speed. The error would be the difference between the input amount and the acceptable amount.
+* If we increase the speed or amount, we might get more defect products and she suggested we do a sensitivity analysis to test different levels. Use the machine in low, medium and high speeds and run it 3 times to test defect products, and also the same for low, medium and high amount to check which one gives the best output with the less defective. 
+
+
 **Summary of the supervisor meeting 30-10-2020**
 * We started the meeting with giving Parisa access to our github, which we made private.
 * After this we showed her the current program. 
