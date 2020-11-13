@@ -3,7 +3,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 **Agenda for the supervisor meeting d. 13/11-2020:**
 * Showcase the current website (updates from last time)
-* 
+* We got an email from Thomas, and will try to use his "fix" on the Beer-machine within the next week.
 
 
 ------------------------------------------------------------------
