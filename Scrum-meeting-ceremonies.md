@@ -9,6 +9,39 @@
 3. Continue doing
 
 ***
+**Scrum meeting 13-11-2020**
+
+Andreas
+1. Developed thread sleep for the subscription
+2. Automate batch id and machine speed etc. 
+3. Nope. 
+
+Jonas
+1. Implemented graphs in the statistical analysis and found that their is resources that can be monitored. 
+2. Statistical analysis has to be done. 
+3. If the database can be worked upon. 
+ 
+Karthi
+1. OEE calculated. 
+2. Error function. 
+3. Nope. 
+
+Arem
+1. Made rows for the batch reports, and prints it, and tried to make a batch report save able. 
+2. Connect batch reports to the frontend end save pdf. 
+3. Nope. 
+
+Emma
+1. Production data in the batch report - made frontend design. 
+2. Continue to the front end design. 
+3. Nope. 
+
+Wahid
+1. Made searchable products.
+2. Help others.
+3. Nope. 
+
+***
 **Scrum meeting 06-11-2020**
 
 Andreas
