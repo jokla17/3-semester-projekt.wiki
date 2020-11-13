@@ -1,5 +1,12 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 13-11-2020**
+* We showed her how far we have come with the implementation of the system.
+* We answered all of her questions about the functionality of the system.
+* Parissa said that it would be helpful to have the defective products on the graph about **Produced products over time**.
+* Parissa also said that we could make another graph with type of beer, speedlevel and number of defective products.
+* Parissa suggested that we could save our batch reports as excel format as well as PDF. 
+
 **Summary of the supervisor meeting 06-11-2020** 
 * We showed her our website:
 * She thought it looked good and had a few questions regarding the website functionality;
