@@ -1,12 +1,12 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
 
 **Agenda for the supervisor meeting d. 20/11-2020:**
-* Showcase the current website and code.
-
-
-**Agenda for the supervisor meeting d. 13/11-2020:**
 * Showcase the current website (updates from last time)
 * We got an email from Thomas, and will try to use his "fix" on the Beer-machine within the next week.
+
+
+**Agenda for the group meeting d. 20/11-2020:**
+* Some of the group members are looking at their assigments which is either code or filling in the rapport
 
 
 ------------------------------------------------------------------
