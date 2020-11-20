@@ -9,6 +9,39 @@
 3. Continue doing
 
 ***
+**Scrum meeting 20-11-2020**
+
+Andreas
+1. With Wahid, made automatic id and optimal speed. 
+2. Project report and might also be code. 
+3. Nope. 
+
+Jonas
+1. Made statistical analysis nearly finished. 
+2. Make states graph finish and report. 
+3. If states are not done. 
+ 
+Karthi
+1. Report - Implementation, OEE and error function (Improvements) 
+2. Primarily report.
+3. Nope. 
+
+Arem
+1. Batch reports shown on reports page. 
+2. Pagination and save pdf. 
+3. Not finding suitable solutions. 
+
+Emma
+1. Datovariable and summary in the project. 
+2. Report or implementation.
+3. Nope. 
+
+Wahid
+1. States.
+2. As much as possible.
+3. Nope.
+
+***
 **Scrum meeting 13-11-2020**
 
 Andreas
