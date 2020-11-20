@@ -1,4 +1,11 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
+**Agenda for the supervisor meeting d. 27/11-2020:**
+
+**Agenda for the group meeting d. 27/11-2020:**
+* The remaining sections in the report that needed to be worked on, was divided between the group members to be finished before next week.
+* Diagrams needed to be updated with added functionality. 
+* The statistical data analysis needed some graphical minor changes.
+* Booking for the beer machine was done for monday 23th to conduct test to find the optimal machine speed.
 
 **Agenda for the supervisor meeting d. 20/11-2020:**
 * Showcase the current website (updates from last time)
