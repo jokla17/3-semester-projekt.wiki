@@ -1,9 +1,11 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+----------------------------------------------------------------
 **Log for 20-11-2020:**
 * All code has been merged.
 * Statistics analysis has been done and implemented in the code.
 * Nearly all requirements has been fulfilled.
+
 ----------------------------------------------------------------
 **Log for 06-11-2020:**
 * We have implemented a database using Mongodb.
