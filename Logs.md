@@ -1,5 +1,10 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
+**Log for 20-11-2020:**
+* All code has been merged.
+* Statistics analysis has been done and implemented in the code.
+* Nearly all requirements has been fulfilled.
+----------------------------------------------------------------
 **Log for 06-11-2020:**
 * We have implemented a database using Mongodb.
 * We have added the rest of the HTML templates.
@@ -8,11 +13,12 @@ Logs of our project work is described below - last log inserted is always at the
 * We have setup our mongodb database to work with the CRUD format.
 * We have made text formating of database inputs. 
 
+----------------------------------------------------------------
 **Log for 30-10-2020:**
 * We continued working on the website and set up all the different functionality while maintaining it as user friendly. 
 * We worked on the code in the client to optimize the subscription functionality and making it show all the different variables in an JSON format besides only prodProcessedCount.
 
-
+----------------------------------------------------------------
 **Log for 23-10-2020:**
 * We made it possible to read and write to/from the website.
 * We made a few changes to the website, so we can start a production via the start button on the website.
