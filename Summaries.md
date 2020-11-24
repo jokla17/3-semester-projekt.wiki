@@ -1,12 +1,20 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
 **Summary of the supervisor meeting 13-11-2020**
+* Parisa said we were in top 1'% - which is good.
+* Showcased our product once again, really good.
+* Needed to be able to click on individual batch reports on the page: Batch reports.
+* She liked the statistical analysis.
+
+-------------------------------------------------------------------
+**Summary of the supervisor meeting 13-11-2020**
 * We showed her how far we have come with the implementation of the system.
 * We answered all of her questions about the functionality of the system.
 * Parissa said that it would be helpful to have the defective products on the graph about **Produced products over time**.
 * Parissa also said that we could make another graph with type of beer, speedlevel and number of defective products.
 * Parissa suggested that we could save our batch reports as excel format as well as PDF. 
 
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 06-11-2020** 
 * We showed her our website:
 * She thought it looked good and had a few questions regarding the website functionality;
@@ -14,7 +22,7 @@ Summaries of the supervisor meetings are listed below - last summary is at the t
 * She asked about how we will define the acceptable products. We discussed how it would be the total amount produced minus the defective one and we don’t have anything to do with the definition of an defective product. Parisa then suggested that we could calculate it by plotting the errors against the machine speed to find the optimal speed. The error would be the difference between the input amount and the acceptable amount.
 * If we increase the speed or amount, we might get more defect products and she suggested we do a sensitivity analysis to test different levels. Use the machine in low, medium and high speeds and run it 3 times to test defect products, and also the same for low, medium and high amount to check which one gives the best output with the less defective. 
 
-
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 30-10-2020**
 * We started the meeting with giving Parisa access to our github, which we made private.
 * After this we showed her the current program. 
@@ -22,8 +30,7 @@ Summaries of the supervisor meetings are listed below - last summary is at the t
 * She think the website Tobias made in his sparetime looks nice. 
 * We spoke back and forth about the beermachine location.
 
-
-
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 21-10-2020**
 * Feedback on the group' chosen route, when it comes to our development process.
 - Deployment diagram: does not have a connected database.
@@ -39,7 +46,7 @@ Summaries of the supervisor meetings are listed below - last summary is at the t
 * Make the report fun to read.
 * Send tecnical questions to Parisa by mail.
 
-
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 09-10-2020**
 * Parisa agreed with most of the points in the reviews sent to us from group 04 and group 06.
 * Section 3.2 'Requirements with MoSCoW' should be with a capital S.
