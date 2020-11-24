@@ -1,10 +1,10 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
-**Summary of the supervisor meeting 13-11-2020**
+**Summary of the supervisor meeting 20-11-2020**
 * Parisa said we were in top 1'% - which is good.
 * Showcased our product once again, really good.
 * Needed to be able to click on individual batch reports on the page: Batch reports.
-* She liked the statistical analysis.
+* She liked the statistical analysis page.
 
 -------------------------------------------------------------------
 **Summary of the supervisor meeting 13-11-2020**
