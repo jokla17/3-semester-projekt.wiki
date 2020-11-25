@@ -4,6 +4,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 **Agenda for the supervisor meeting d. 27/11-2020:**
 * Showcase the current website (updates from last time).
 * Showcase the current state of the project report.
+* Digitaleksamen
 
 **Agenda for the group meeting d. 27/11-2020:**
 * The remaining sections in the report that needed to be worked on, was divided between the group members to be finished before next week.
