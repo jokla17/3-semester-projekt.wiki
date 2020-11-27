@@ -9,6 +9,39 @@
 3. Continue doing
 
 ***
+**Scrum meeting 27-11-2020**
+
+Andreas
+1. Written method section in the project report - high level version (Domain model looked at).
+2. Domain model section finished. 
+3. Nope. 
+
+Jonas
+1. Korrektur til afsnit. 
+2. Korrektur. 
+3. Nope. 
+ 
+Karthi
+1. Preface in the report, validation and verification, reflection. 
+2. Rød-tråd.
+3. Nope. 
+
+Arem
+1. Fixed bug in batch reports page. 
+2. Some design - look at the project report. 
+3. Nope. 
+
+Emma
+1. Summmary is done. 
+2. Evaluation. 
+3. Nope. 
+
+Wahid
+1. Reflection and Verification and validation with Karthi, figurtekst on all images, list of figures, tables and picture, see statistics on batch reports. 
+2. Report.
+3. Nope. 
+
+***
 **Scrum meeting 20-11-2020**
 
 Andreas
