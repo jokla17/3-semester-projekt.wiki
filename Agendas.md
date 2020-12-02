@@ -3,7 +3,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 ------------------------------------------------------------------
 
 **Agenda for the supervisor meeting d. 04/12-2020:**
-* Feedback on the project report - what is needed?
+* Feedback on the project report.
 * Checkout our system again.
 
 **Agenda for the group meeting d. 04/12-2020:**
