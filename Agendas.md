@@ -1,4 +1,15 @@
 Agendas for the group- and supervisor meetings is described below - the last agenda is at the top.
+
+------------------------------------------------------------------
+
+**Agenda for the supervisor meeting d. 04/12-2020:**
+* Feedback on the project report - what is needed?
+* Checkout our system again.
+
+**Agenda for the group meeting d. 04/12-2020:**
+* Korrektur on project report.
+* Show case additional nodes - maybe create even more things in the system
+
 ------------------------------------------------------------------
 
 **Agenda for the supervisor meeting d. 27/11-2020:**
@@ -11,6 +22,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Diagrams needed to be updated with added functionality. 
 * The statistical data analysis needed some graphical minor changes.
 * Booking for the beer machine was done for monday 23th to conduct test to find the optimal machine speed.
+
 ------------------------------------------------------------------
 
 **Agenda for the supervisor meeting d. 20/11-2020:**
@@ -20,7 +32,6 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 **Agenda for the group meeting d. 20/11-2020:**
 * Some of the group members are looking at their assigments which is either code or filling in the rapport
-
 
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 6/11-2020:**
