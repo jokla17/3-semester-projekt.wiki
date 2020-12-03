@@ -1,6 +1,12 @@
 Logs of our project work is described below - last log inserted is always at the top. 
 
 ----------------------------------------------------------------
+**Log for 27-11-2020:**
+* Report is almost done.
+* Report draft was sent.
+* Discussion about some arangement of the code.
+----------------------------------------------------------------
+
 **Log for 20-11-2020:**
 * All code has been merged.
 * Statistics analysis has been done and implemented in the code.
