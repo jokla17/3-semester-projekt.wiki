@@ -1,5 +1,19 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 04-12-2020**
+* Table and figur numbers should be on top of the table.
+* Tables should be centered.
+* Check all abbreviations 
+* Footnotes: References should be in parentheses in the text not as footnotes.
+* Some sections in the report is not obvious what the group have done e.g. in the analysis etc.
+* The OEE should be sent to Parisa : 200 Machine speed, 100 amount, 3 defective products.. Our version were correct, but sent a explanation of it.
+* OEE need some examples of how to calculate it.
+* Some of the sections is repeating the same stuff.
+* Picture of the single batch report was in the appendix, but should be in the body of the report.
+*All in all the report was fine, but include more examples.
+* "The production process/line was not efficient enough to keep up with the rising demands" correction from Jonas
+
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 27-11-2020**
 * She likes our program, and even though we have fulfilled all the requirements, we can implement nice to have things as well!
 * Exam will be attended physically at SDU, both group and individually!
