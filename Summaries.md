@@ -1,5 +1,12 @@
 Summaries of the supervisor meetings are listed below - last summary is at the top.
 -------------------------------------------------------------------
+**Summary of the supervisor meeting 27-11-2020**
+* She likes our program, and even though we have fulfilled all the requirements, we can implement nice to have things as well!
+* Exam will be attended physically at SDU, both group and individually!
+* We can do the group presentation of showcasing the product as a video or normally, however, she thinks it is best, if we do it in a video before hand - fewer errors and prone to other exceptions that might happen at the exam.
+* She does not decide whether the exam is online or physically.
+
+-------------------------------------------------------------------
 **Summary of the supervisor meeting 20-11-2020**
 * Parisa said we were in top 1'% - which is good.
 * Showcased our product once again, really good.
