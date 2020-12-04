@@ -9,6 +9,39 @@
 3. Continue doing
 
 ***
+**Scrum meeting 04-12-2020**
+
+Andreas
+1. Read group 06 draft.
+2. Correct report.
+3. Nothing. 
+
+Jonas
+1. Serve websites and not through liveserver.  
+2. Correct project report. 
+3. Nope. 
+
+Karthi
+1. Correct the evaluation. 
+2. Correct report - new exercises
+3. Nope. 
+
+Arem
+1. Correct the sections in the report he made in the report - and comments. 
+2. Correct report (all things) 
+3. Nope. 
+
+Emma
+1. All things. 
+2. Correct report.
+3. Nope. 
+
+Wahid
+1. Found unique elements in UA expert.
+2. Everything.
+3. Everything.
+
+***
 **Scrum meeting 27-11-2020**
 
 Andreas
