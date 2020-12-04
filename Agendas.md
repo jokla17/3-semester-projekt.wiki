@@ -2,7 +2,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 11/12-2020:**
-* Show the final product before turning the assignment. 
+* Show the final product before turning in the assignment. 
 * Feedback on the report. 
 
 **Agenda for the group meeting d. 11/12-2020:**
