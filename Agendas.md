@@ -2,11 +2,13 @@ Agendas for the group- and supervisor meetings is described below - the last age
 
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 11/12-2020:**
-*
+* Show the final product before turning the assignment. 
+* Feedback on the report. 
 
-**Agenda for the group meeting d. 011/12-2020:**
+**Agenda for the group meeting d. 11/12-2020:**
 * Everyone finishes their assigned tasks before this meeting
 * The end-goal is that everything i 99.9% finished before the meeting, and then we can discuss minor details or polishing at the meeting
+* Meet 13:00, Monday 07-12-2020.
 
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 04/12-2020:**
