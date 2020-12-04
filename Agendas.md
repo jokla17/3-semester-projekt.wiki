@@ -9,6 +9,7 @@ Agendas for the group- and supervisor meetings is described below - the last age
 * Everyone finishes their assigned tasks before this meeting
 * The end-goal is that everything i 99.9% finished before the meeting, and then we can discuss minor details or polishing at the meeting
 * Meet 13:00, Monday 07-12-2020.
+* Meet sunday 06-12-2020.
 
 ------------------------------------------------------------------
 **Agenda for the supervisor meeting d. 04/12-2020:**
