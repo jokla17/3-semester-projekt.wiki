@@ -9,7 +9,7 @@
 3. Continue doing
 
 ***
-**Scrum meeting 04-12-2020**
+**Scrum meeting 11-12-2020**
 
 Andreas
 1. Read the whole report and crash tests.
