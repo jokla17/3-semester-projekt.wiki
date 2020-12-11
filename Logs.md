@@ -1,4 +1,10 @@
 Logs of our project work is described below - last log inserted is always at the top. 
+----------------------------------------------------------------
+**Log for 11-12-2020:**
+* Finished working on the report and corrected all the comments and feedback.
+* Minor bugs in the code was fixed before submission.
+* Diagrams and etc. got updated
+
 
 ----------------------------------------------------------------
 **Log for 27-11-2020:**
