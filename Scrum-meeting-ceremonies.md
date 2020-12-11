@@ -12,6 +12,39 @@
 **Scrum meeting 04-12-2020**
 
 Andreas
+1. Read the whole report and crash tests.
+2. Be done today. 
+3. N/A 
+
+Jonas
+1. Read the whole report. 
+2. N/A
+3. N/A
+
+Karthi
+1. Read the whole report and cleaned the detailed requirements. 
+2. N/A
+3. N/A
+
+Arem
+1. Read the whole report - buttons is not fixed.
+2. N/A
+3. N/A
+
+Emma
+1. Read the whole report - cleaned minor things. 
+2. N/A
+3. N/A
+
+Wahid
+1. Read the whole report - fix the bug.
+2. N/A
+3. N/A 
+
+***
+**Scrum meeting 04-12-2020**
+
+Andreas
 1. Read group 06 draft.
 2. Correct report.
 3. Nothing. 
