@@ -5,6 +5,11 @@ Logs of our project work is described below - last log inserted is always at the
 * Minor bugs in the code was fixed before submission.
 * Diagrams and etc. got updated
 
+----------------------------------------------------------------
+**Log for 4-12-2020:**
+* Making the last fixes in the code.
+* writing and fixing typos in the report
+
 
 ----------------------------------------------------------------
 **Log for 27-11-2020:**
