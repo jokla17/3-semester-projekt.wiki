@@ -7,6 +7,8 @@ As a visitor you have access to a variety of information related to the 3 semest
 * **[[Logs]](https://github.com/jokla17/3-semester-projekt/wiki/Logb%C3%B8ger)** Written logs of the project work can be seen to the right on the panel **Pages**
 * **[[Summaries]](https://github.com/jokla17/3-semester-projekt/wiki/Referater)** Summaries of the group and the supervisor meetings can be seen to the right on the panel **Pages**
 
+This project is a software solution/MES for controlling and monitoring a physical beer production machine - fully implemented with a database, user interface in the form of a webpage, Express-server and communication to the machine in Java via OPC-UA. The entire production can be monitored and controlled through the webpage, where the user is able to view live data from the production, view statistics regarding previous production, create batch reports and view them in the browser or download as PDF-files. The express-server is able to manage the production through .jar files as to avoid running an extra java-application behind the back-end in order for it to function.
+
 ***
 
 ### Links
